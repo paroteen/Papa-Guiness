@@ -1,29 +1,15 @@
 import { motion } from 'motion/react';
 import { MapPin, Phone, Mail, Clock } from 'lucide-react';
+import PageHero from '../components/PageHero';
 
 export default function Contact() {
   return (
-    <div className="pt-24 pb-16">
-      {/* Header */}
-      <div className="bg-brand-ink text-white py-20 mb-16">
-        <div className="container mx-auto px-4 text-center">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="font-serif text-5xl md:text-6xl font-bold mb-6"
-          >
-            Contact Us
-          </motion.h1>
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-xl text-white/80 max-w-2xl mx-auto"
-          >
-            We're here to help. Reach out to us for bookings, inquiries, or any assistance you need.
-          </motion.p>
-        </div>
-      </div>
+    <div className="pb-16">
+      <PageHero 
+        title="Contact Us" 
+        subtitle="We're here to help. Reach out to us for bookings, inquiries, or any assistance you need."
+        imageSrc="https://images.unsplash.com/photo-1559339352-11d035aa65de?q=80&w=1974&auto=format&fit=crop"
+      />
 
       <div className="container mx-auto px-4">
         <div className="flex flex-col lg:flex-row gap-12 lg:gap-20">
@@ -53,7 +39,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-brand-ink mb-1">Phone / WhatsApp</h4>
-                    <p className="text-gray-600">+250 700 000 000</p>
+                    <p className="text-gray-600">+250 780 680 537</p>
                   </div>
                 </div>
                 
@@ -63,7 +49,7 @@ export default function Contact() {
                   </div>
                   <div>
                     <h4 className="font-bold text-brand-ink mb-1">Email</h4>
-                    <p className="text-gray-600">info@papaguinness.com</p>
+                    <p className="text-gray-600">Nkurupacifique96@gmail.com</p>
                   </div>
                 </div>
                 
@@ -81,7 +67,7 @@ export default function Contact() {
             
             <div className="pt-8">
               <a 
-                href="https://wa.me/250700000000" 
+                href="https://wa.me/250780680537" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="w-full flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 rounded-xl font-medium transition-colors text-lg"

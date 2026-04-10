@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Calendar, Users, Home } from 'lucide-react';
 import { useState } from 'react';
+import PageHero from '../components/PageHero';
 
 export default function Booking() {
   const [checkIn, setCheckIn] = useState('');
@@ -8,26 +9,13 @@ export default function Booking() {
   const today = new Date().toISOString().split('T')[0];
 
   return (
-    <div className="pt-24 pb-16 bg-brand-bg min-h-screen">
+    <div className="pb-16 bg-brand-bg min-h-screen">
+      <PageHero 
+        title="Book Your Stay" 
+        subtitle="Fill out the form below to request a reservation. We will confirm availability shortly."
+        imageSrc="https://images.unsplash.com/photo-1544148103-0773bf10d330?q=80&w=2070&auto=format&fit=crop"
+      />
       <div className="container mx-auto px-4 max-w-4xl">
-        <div className="text-center mb-12">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="font-serif text-4xl md:text-5xl font-bold text-brand-ink mb-4"
-          >
-            Book Your Stay
-          </motion.h1>
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-gray-600 text-lg"
-          >
-            Fill out the form below to request a reservation. We will confirm availability shortly.
-          </motion.p>
-        </div>
-
         <motion.div 
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
@@ -153,7 +141,7 @@ export default function Booking() {
                   Request Booking
                 </button>
                 <a 
-                  href="https://wa.me/250700000000" 
+                  href="https://wa.me/250780680537" 
                   target="_blank" 
                   rel="noopener noreferrer"
                   className="flex-1 flex items-center justify-center gap-2 bg-[#25D366] hover:bg-[#20bd5a] text-white px-8 py-4 rounded-xl font-medium transition-colors uppercase tracking-wider"

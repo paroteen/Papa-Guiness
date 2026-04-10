@@ -47,11 +47,11 @@ export default function Footer() {
               </li>
               <li className="flex items-center gap-3">
                 <Phone size={20} className="text-brand-gold shrink-0" />
-                <span className="text-white/70">+250 700 000 000</span>
+                <span className="text-white/70">+250 780 680 537</span>
               </li>
               <li className="flex items-center gap-3">
                 <Mail size={20} className="text-brand-gold shrink-0" />
-                <span className="text-white/70">info@papaguinness.com</span>
+                <span className="text-white/70">Nkurupacifique96@gmail.com</span>
               </li>
             </ul>
           </div>

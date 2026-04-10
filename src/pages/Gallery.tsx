@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { useState } from 'react';
 import { X } from 'lucide-react';
+import PageHero from '../components/PageHero';
 
 export default function Gallery() {
   const [selectedImage, setSelectedImage] = useState<string | null>(null);
@@ -18,27 +19,12 @@ export default function Gallery() {
   ];
 
   return (
-    <div className="pt-24 pb-16">
-      {/* Header */}
-      <div className="bg-brand-ink text-white py-20 mb-16">
-        <div className="container mx-auto px-4 text-center">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="font-serif text-5xl md:text-6xl font-bold mb-6"
-          >
-            Gallery
-          </motion.h1>
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-xl text-white/80 max-w-2xl mx-auto"
-          >
-            Take a visual tour of Papa Guinness Hotel Apartment.
-          </motion.p>
-        </div>
-      </div>
+    <div className="pb-16">
+      <PageHero 
+        title="Gallery" 
+        subtitle="Take a visual tour of Papa Guinness Hotel Apartment & Restaurant."
+        imageSrc="https://images.unsplash.com/photo-1504674900247-0877df9cc836?q=80&w=2070&auto=format&fit=crop"
+      />
 
       <div className="container mx-auto px-4">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

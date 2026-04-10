@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
 import { Link } from 'react-router-dom';
 import { Wifi, Coffee, Car, Tv, Wind, Shield } from 'lucide-react';
+import PageHero from '../components/PageHero';
 
 export default function Rooms() {
   const rooms = [
@@ -48,27 +49,12 @@ export default function Rooms() {
   ];
 
   return (
-    <div className="pt-24 pb-16">
-      {/* Header */}
-      <div className="bg-brand-ink text-white py-20 mb-16">
-        <div className="container mx-auto px-4 text-center">
-          <motion.h1 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            className="font-serif text-5xl md:text-6xl font-bold mb-6"
-          >
-            Our Apartments
-          </motion.h1>
-          <motion.p 
-            initial={{ opacity: 0, y: 20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.1 }}
-            className="text-xl text-white/80 max-w-2xl mx-auto"
-          >
-            Find your perfect home away from home in Kigali.
-          </motion.p>
-        </div>
-      </div>
+    <div className="pb-16">
+      <PageHero 
+        title="Our Apartments" 
+        subtitle="Find your perfect home away from home in Kigali."
+        imageSrc="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?q=80&w=2070&auto=format&fit=crop"
+      />
 
       <div className="container mx-auto px-4">
         {/* Rooms List */}

@@ -8,8 +8,7 @@ export default function Navbar() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
   const location = useLocation();
 
-  const isHome = location.pathname === '/';
-  const isSolid = isScrolled || !isHome;
+  const isSolid = isScrolled;
 
   useEffect(() => {
     const handleScroll = () => {
@@ -64,7 +63,7 @@ export default function Navbar() {
 
         <div className="hidden md:flex items-center gap-4">
           <a
-            href="https://wa.me/250700000000"
+            href="https://wa.me/250780680537"
             target="_blank"
             rel="noopener noreferrer"
             className={`flex items-center gap-2 text-sm font-medium ${
@@ -72,7 +71,7 @@ export default function Navbar() {
             } transition-colors`}
           >
             <Phone size={16} />
-            <span>+250 700 000 000</span>
+            <span>+250 780 680 537</span>
           </a>
           <Link
             to="/booking"
@@ -124,7 +123,7 @@ export default function Navbar() {
                 Book Now
               </Link>
               <a
-                href="https://wa.me/250700000000"
+                href="https://wa.me/250780680537"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center gap-2 text-brand-green font-medium mt-4"
